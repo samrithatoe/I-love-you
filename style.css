@@ -1,0 +1,25 @@
+:root { --brand: #0f766e; --brand-dark: #115e59; }
+body { font-family: 'Kantumruy Pro', sans-serif; background: #f3f5f7; }
+.navbar { background: var(--brand); }
+.btn-brand { background: var(--brand); color: #fff; border: 0; }
+.btn-brand:hover { background: var(--brand-dark); color: #fff; }
+.text-brand { color: var(--brand) !important; }
+.cat-btn { border-color: var(--brand); color: var(--brand); }
+.cat-btn.active, .cat-btn:hover { background: var(--brand); color: #fff; }
+.product-card { border: 0; border-radius: 14px; overflow: hidden; transition: .2s; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,.09); }
+.product-img { height: 200px; object-fit: cover; width: 100%; background: #e9ecef; }
+.desc { font-size: .8rem; color: #6c757d; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.offcanvas-header-brand { background: var(--brand); }
+.khqr-card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,.1); max-width: 290px; margin: 0 auto; border: 1px solid #ddd; }
+.khqr-header { background: #E1232E; color: #fff; padding: 10px; font-weight: 700; text-align: center; }
+#qrcode { display: flex; justify-content: center; margin: 12px 0; }
+.qr-custom-img { max-height: 200px; }
+/* admin */
+body.login-page { background: #e8eef0; }
+.login-card { width: 360px; max-width: 92vw; }
+.stat { border: 0; border-radius: 14px; }
+.stat .num { font-size: 1.6rem; font-weight: 700; }
+.table-scroll-products { max-height: 430px; }
+.thumb-40 { width: 40px; height: 40px; object-fit: cover; }
+.thumb-50 { width: 50px; }
